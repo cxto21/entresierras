@@ -116,6 +116,7 @@ function Navbar() {
             <p className="text-xs text-[#8b6343] tracking-widest uppercase">
               Inmobiliaria Cordobesa
             </p>
+            <p className="text-[10px] text-gray-400 tracking-wide">MP. 1243</p>
           </div>
         </div>
 
@@ -615,9 +616,19 @@ function Footer() {
           </address>
         </div>
 
-        <div className="border-t border-white/10 pt-6 text-center text-xs text-gray-500">
-          © {new Date().getFullYear()} Entre Sierras — Inmobiliaria Cordobesa.
-          Todos los derechos reservados.
+        <div className="border-t border-white/10 pt-6 text-center text-xs text-gray-500 space-y-1">
+          <p>© {new Date().getFullYear()} Entre Sierras — Inmobiliaria Cordobesa. Todos los derechos reservados.</p>
+          <p>
+            Desarrollado por{" "}
+            <a
+              href="https://naiamstudio.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-green-400 hover:text-white transition-colors"
+            >
+              Naiam Studio
+            </a>
+          </p>
         </div>
       </div>
     </footer>
