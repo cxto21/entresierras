@@ -96,7 +96,7 @@ const services = [
 function Navbar() {
   return (
     <header className="fixed top-0 inset-x-0 z-50 bg-white/90 backdrop-blur-md shadow-sm">
-        <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+        <div className="max-w-7xl mx-auto px-6 h-24 flex items-center justify-between">
         <div className="flex items-center gap-3">
           <Image
             src="https://lh3.googleusercontent.com/p/AF1QipNmZp6iHSDLL-0YPpmRrdLNfR7WughsPyVxnD6a=w600-h650-p-k-no"
@@ -147,7 +147,7 @@ function Navbar() {
 
 function Hero() {
   return (
-    <section className="relative min-h-screen flex items-center overflow-hidden pt-[72px]">
+    <section className="relative min-h-screen flex items-center overflow-hidden pt-24">
       <div className="absolute inset-0 bg-gradient-to-br from-[#d6e8f0] via-[#e8f0d6] to-[#f5f0e8]" />
 
       <svg
