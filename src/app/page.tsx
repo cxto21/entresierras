@@ -191,7 +191,7 @@ function Stats() {
     <section className="bg-[#3a6b35] py-14">
       <div className="max-w-5xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8 text-center text-white">
         {[
-          { value: "+200", label: "Propiedades vendidas" },
+          { value: "+50", label: "Propiedades vendidas" },
           { value: "5", label: "Zonas cubiertas" },
           { value: "+10", label: "Años de experiencia" },
           { value: "100%", label: "Clientes satisfechos" },
