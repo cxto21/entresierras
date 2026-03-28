@@ -101,8 +101,8 @@ function Navbar() {
           <Image
             src="https://lh3.googleusercontent.com/p/AF1QipNmZp6iHSDLL-0YPpmRrdLNfR7WughsPyVxnD6a=w600-h650-p-k-no"
             alt="Entre Sierras Logo"
-            width={64}
-            height={64}
+            width={83}
+            height={83}
             className="rounded-full object-cover"
             unoptimized
           />
