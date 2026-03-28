@@ -8,6 +8,18 @@ The template is a clean Next.js 16 starter with TypeScript and Tailwind CSS 4. I
 
 ## Recently Completed
 
+- [x] Landing page completa para inmobiliaria "Entre Sierras" (Unquillo, Córdoba)
+  - Navbar fija con logo y links de navegación
+  - Hero con gradiente de sierras y logo destacado
+  - Sección de estadísticas (strip verde)
+  - Sección "Nosotros" con dirección en Unquillo
+  - Sección "Zonas" (Unquillo, Mendiolaza, Villa Allende, Río Ceballos, Cabaña)
+  - Cartas de propiedades destacadas con hover effects
+  - Sección de servicios sobre fondo verde oscuro
+  - Formulario de contacto + info de ubicación + mapa embed
+  - Footer completo con zonas y servicios
+  - Paleta verde serrano + tierra cordobesa
+  - Fuentes: Playfair Display (títulos) + Inter (cuerpo)
 - [x] Base Next.js 16 setup with App Router
 - [x] TypeScript configuration with strict mode
 - [x] Tailwind CSS 4 integration
