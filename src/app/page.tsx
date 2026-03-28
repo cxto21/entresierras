@@ -116,7 +116,7 @@ function Navbar() {
             <p className="text-xs text-[#8b6343] tracking-widest uppercase">
               Inmobiliaria Cordobesa
             </p>
-            <p className="text-[10px] text-gray-400 tracking-wide">MP. 1243</p>
+            <p className="text-[10px] text-gray-400 tracking-wide font-bold">MP. 1243</p>
           </div>
         </div>
 
@@ -208,7 +208,7 @@ function Hero() {
         </div>
 
         <div className="flex-shrink-0 flex flex-col items-center gap-4">
-          <div className="w-56 h-56 md:w-72 md:h-72 rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-white">
+          <div className="w-56 h-56 md:w-72 md:h-72 rounded-full overflow-hidden shadow-2xl">
             <Image
               src="https://lh3.googleusercontent.com/p/AF1QipNmZp6iHSDLL-0YPpmRrdLNfR7WughsPyVxnD6a=w600-h650-p-k-no"
               alt="Entre Sierras"
@@ -229,6 +229,7 @@ function Hero() {
             <p className="text-xs text-[#8b6343] tracking-widest uppercase">
               Inmobiliaria Cordobesa
             </p>
+            <p className="text-xs text-gray-500 font-bold mt-0.5">MP. 1243</p>
           </div>
         </div>
       </div>
