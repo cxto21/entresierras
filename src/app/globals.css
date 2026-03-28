@@ -1,1 +1,24 @@
 @import "tailwindcss";
+
+@theme {
+  --font-playfair: var(--font-playfair);
+  --font-inter: var(--font-inter);
+
+  --color-sierra-green: #3a6b35;
+  --color-sierra-green-dark: #2a4f28;
+  --color-sierra-green-light: #5a9e52;
+  --color-sierra-earth: #8b6343;
+  --color-sierra-cream: #f5f0e8;
+  --color-sierra-sand: #e8dcc8;
+  --color-sierra-sky: #d6e8f0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-inter), sans-serif;
+  background-color: var(--color-sierra-cream);
+  color: #2c2c2c;
+}
