@@ -23,11 +23,6 @@ const zones = [
     desc: "Naturaleza desbordante, el río, cascadas y un ambiente ideal para vivir en contacto con la montaña.",
     icon: "🏞️",
   },
-  {
-    name: "Cabaña",
-    desc: "Zona exclusiva con grandes terrenos para construir tu refugio soñado en plena sierra cordobesa.",
-    icon: "🏡",
-  },
 ];
 
 const properties = [
@@ -191,9 +186,9 @@ function Hero() {
             <span className="text-[#3a6b35]">entre las sierras</span>
           </h1>
           <p className="text-lg md:text-xl text-gray-600 max-w-xl mb-10 mx-auto md:mx-0">
-            Encontrá tu propiedad ideal en Unquillo, Mendiolaza, Villa Allende,
-            Río Ceballos y Cabaña. Más de una década ayudando familias a vivir
-            la sierra cordobesa.
+            Encontrá tu propiedad ideal en Unquillo, Mendiolaza, Villa Allende
+            y Río Ceballos. Más de una década ayudando familias a vivir la
+            sierra cordobesa.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
             <a
@@ -392,8 +387,8 @@ function Properties() {
         </h2>
         <p className="mt-4 text-gray-500 max-w-xl mx-auto">
           Explorá todas nuestras propiedades en las sierras cordobesas: casas,
-          terrenos, cabañas y más en Unquillo, Mendiolaza, Villa Allende, Río
-          Ceballos y Cabaña.
+          terrenos, cabañas y más en Unquillo, Mendiolaza, Villa Allende y Río
+          Ceballos.
         </p>
 
         <div className="mt-12 bg-white rounded-3xl shadow-lg p-10 flex flex-col items-center gap-6">
