@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Navbar from "./components/Navbar";
 
 /* ─── Data ──────────────────────────────────────────────────────────────────── */
 
@@ -92,58 +93,6 @@ const services = [
 ];
 
 /* ─── Components ─────────────────────────────────────────────────────────────── */
-
-function Navbar() {
-  return (
-    <header className="fixed top-0 inset-x-0 z-50 bg-white/90 backdrop-blur-md shadow-sm">
-        <div className="max-w-7xl mx-auto px-6 h-24 flex items-center justify-between">
-        <div className="flex items-center gap-3">
-          <Image
-            src="https://lh3.googleusercontent.com/p/AF1QipNmZp6iHSDLL-0YPpmRrdLNfR7WughsPyVxnD6a=w600-h650-p-k-no"
-            alt="Entre Sierras Logo"
-            width={83}
-            height={83}
-            className="rounded-full object-cover"
-            unoptimized
-          />
-          <div className="leading-tight">
-            <p
-              className="text-xl font-bold text-[#3a6b35]"
-              style={{ fontFamily: "var(--font-playfair)" }}
-            >
-              Entre Sierras
-            </p>
-            <p className="text-xs text-[#8b6343] tracking-widest uppercase">
-              Inmobiliaria Cordobesa
-            </p>
-            <p className="text-[10px] text-gray-900 tracking-wide font-bold">MP. 1243</p>
-          </div>
-        </div>
-
-        <nav className="hidden md:flex items-center gap-8 text-sm font-medium text-gray-700">
-          <a href="#nosotros" className="hover:text-[#3a6b35] transition-colors">
-            Nosotros
-          </a>
-          <a href="#zonas" className="hover:text-[#3a6b35] transition-colors">
-            Zonas
-          </a>
-          <a href="#propiedades" className="hover:text-[#3a6b35] transition-colors">
-            Propiedades
-          </a>
-          <a href="#servicios" className="hover:text-[#3a6b35] transition-colors">
-            Servicios
-          </a>
-          <a
-            href="#contacto"
-            className="px-5 py-2 bg-[#3a6b35] text-white rounded-full hover:bg-[#2a4f28] transition-colors"
-          >
-            Contacto
-          </a>
-        </nav>
-      </div>
-    </header>
-  );
-}
 
 function Hero() {
   return (

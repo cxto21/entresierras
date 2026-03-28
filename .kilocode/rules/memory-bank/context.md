@@ -8,6 +8,12 @@ The template is a clean Next.js 16 starter with TypeScript and Tailwind CSS 4. I
 
 ## Recently Completed
 
+- [x] Navbar responsive con menú hamburguesa para mobile
+  - Botón de 3 líneas (hamburger) visible solo en pantallas < 768px
+  - Animación de transición al abrir/cerrar menú
+  - Links de navegación se despliegan verticalmente
+  - Cierre automático del menú al hacer click en un link
+  - Componente extraído a `src/app/components/Navbar.tsx` (client component)
 - [x] Landing page completa para inmobiliaria "Entre Sierras" (Unquillo, Córdoba)
   - Navbar fija con logo y links de navegación
   - Hero con gradiente de sierras y logo destacado
@@ -34,6 +40,7 @@ The template is a clean Next.js 16 starter with TypeScript and Tailwind CSS 4. I
 | `src/app/page.tsx` | Home page | ✅ Ready |
 | `src/app/layout.tsx` | Root layout | ✅ Ready |
 | `src/app/globals.css` | Global styles | ✅ Ready |
+| `src/app/components/Navbar.tsx` | Navbar con menú hamburguesa mobile | ✅ Ready |
 | `.kilocode/` | AI context & recipes | ✅ Ready |
 
 ## Current Focus
@@ -96,4 +103,5 @@ export async function GET() {
 
 | Date | Changes |
 |------|---------|
+| 2026-03-28 | Navbar extraída a componente client con menú hamburguesa para mobile |
 | Initial | Template created with base setup |
