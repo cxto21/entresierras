@@ -116,7 +116,7 @@ function Navbar() {
             <p className="text-xs text-[#8b6343] tracking-widest uppercase">
               Inmobiliaria Cordobesa
             </p>
-            <p className="text-[10px] text-gray-400 tracking-wide font-bold">MP. 1243</p>
+            <p className="text-[10px] text-gray-900 tracking-wide font-bold">MP. 1243</p>
           </div>
         </div>
 
